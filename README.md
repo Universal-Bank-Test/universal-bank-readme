@@ -16,10 +16,33 @@
 </ul>
 
 ## 🛠️ Tecnologias Utilizadas
-<ul>
-  <li><b>Front-end:</b> Vue.js</li>
-  <li><b>Back-end (API principal):</b> Laravel</li>
-  <li><b>Cache:</b> Redis</li>
-  <li><b>Mensageria:</b> RabbitMQ</li>
-  <li><b>Microservices:</b> HyperF</li>
-</ul>
+<table>
+  <tr>
+    <td><b>Front-end</b></td>
+    <td>Vue.js</td>
+  </tr>
+  <tr>
+    <td><b>Back-end (API principal)</b></td>
+    <td>Laravel</td>
+  </tr>
+  <tr>
+    <td><b>Caching</b></td>
+    <td>Redis</td>
+  </tr>
+  <tr>
+    <td><b>Mensageria</b></td>
+    <td>RabbitMQ</td>
+  </tr>
+  <tr>
+    <td><b>Microservices</b></td>
+    <td>HyperF</td>
+  </tr>
+  <tr>
+    <td><b>Banco de Dados</b></td>
+    <td>PostgreSQL</td>
+  </tr>
+  <tr>
+    <td><b>Conteinerização</b></td>
+    <td>Docker</td>
+  </tr>
+</table>
